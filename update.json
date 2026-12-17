@@ -1,8 +1,8 @@
 {
   "android":{
-    "version": "0.5.0",
-  "url": "https://github.com/Niharoshka/hdrezka_client_release/releases/download/0.5.0/HDRezka-v0.5.0-release.apk",
-  "changelog": "Внимание! Настройки сбросятся! \n- Добавлены профили пользователей. \n- Добавлена поддержка аккаунта HDRezka (работает синхронизация закладок и истории; статус Premium не проверялся) \n- Добавлена функция пропуска интро, аутро и титров. \n- Добавлен выбор внешнего загрузчика (ADM, FDM) и стороннего плеера для Rezka (MX Player, VLC). \n- Добавлен новый оверлей встроенного плеера. \n- Улучшена главная страница. \n- Исправлены старые ошибки (и, возможно, добавлены новые).",
+    "version": "0.5.1",
+  "url": "https://github.com/Niharoshka/hdrezka_client_release/releases/download/0.5.1/HDRezka-v0.5.1-release.apk",
+  "changelog": "- Исправление ошибок \n- ",
   "is_required": false
   },
   "desktop":{
